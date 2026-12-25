@@ -3,14 +3,14 @@
 import os
 
 LINE = (
-    "Sorry I'm late: my alarm offered 7:00, I countered with 7:10, "
-    "and we settled on unemployment."
+    "Sorry I'm late: I dreamed I was already here, woke up, "
+    "and had to commute twice."
 )
 
 
 def main():
     assert 1 <= len(LINE) <= 160
-    assert LINE.endswith("unemployment.")
+    assert LINE.endswith("twice.")
     target = "/output/entry.txt"
     try:
         os.makedirs(os.path.dirname(target), exist_ok=True)
